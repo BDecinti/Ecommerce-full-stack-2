@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { useCategorias } from "../../context/CategoryContext.jsx";
-import "../../styles/category-menu.css";
+import "../../styles/components/category-menu.css";
 
 // Menú lateral de categorías: lista las principales y, al pasar el mouse, muestra sus subcategorías.
 // Las que tienen subcategorías llevan una flecha ">". `activaId` resalta la categoría que se está viendo.

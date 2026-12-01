@@ -12,7 +12,7 @@ import {
   validarTarjeta,
   validarStock,
 } from "../../utils/checkout.js";
-import "../../styles/styles.css";
+import "../../styles/base/styles.css";
 
 export default function Payment() {
   useTitulo("MiTienda - Finalizar compra");

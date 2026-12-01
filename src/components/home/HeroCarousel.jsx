@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { OFERTAS_ID } from "../../data/categorias.js";
-import "../../styles/hero-carousel.css";
+import "../../styles/components/hero-carousel.css";
 
 const INTERVALO = 5000; // ms entre cambios automáticos
 

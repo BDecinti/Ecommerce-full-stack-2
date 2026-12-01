@@ -4,7 +4,7 @@ import { useAuth } from "../../../context/AuthContext.jsx";
 import ConfirmDialog from "../../../components/common/ConfirmDialog.jsx";
 import useTitulo from "../../../hooks/useTitulo.js";
 import { useUsuarios } from "../../../context/UsuariosContext.jsx";
-import "../../../styles/admin-detail.css";
+import "../../../styles/admin/admin-detail.css";
 
 export default function UserDetail() {
   useTitulo("Administrador - Mostrar Usuario");

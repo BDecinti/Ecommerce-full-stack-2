@@ -6,7 +6,7 @@ import { useAuth } from "../../../context/AuthContext.jsx";
 import AdminTitle from "../../../components/admin/AdminTitle.jsx";
 import EstadoSelect from "../../../components/pedidos/EstadoSelect.jsx";
 import OrderTable from "../../../components/pedidos/OrderTable.jsx";
-import "../../../styles/admin-orders.css";
+import "../../../styles/admin/admin-orders.css";
 
 // Listado de pedidos, del más nuevo al más antiguo, con filtro por estado.
 export default function Orders() {

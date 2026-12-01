@@ -6,7 +6,7 @@ import useTitulo from "../../hooks/useTitulo.js";
 import { useProductos } from "../../context/ProductContext.jsx";
 import { formatearPrecio } from "../../data/productos.js";
 import ProductImage from "../../components/products/ProductImage.jsx";
-import "../../styles/producto-detalle.css";
+import "../../styles/pages/producto-detalle.css";
 
 // Una sola página para todos los productos: el id viene de la URL (/products/3).
 // Antes era productDetail.html?id=3 y un script que rellenaba el DOM a mano.

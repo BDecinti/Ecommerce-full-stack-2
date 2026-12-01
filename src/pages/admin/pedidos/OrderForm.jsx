@@ -8,8 +8,8 @@ import { formatearPrecio } from "../../../data/productos.js";
 import { costoEnvio } from "../../../utils/checkout.js";
 import AdminTitle from "../../../components/admin/AdminTitle.jsx";
 import OrderProductPicker from "../../../components/pedidos/OrderProductPicker.jsx";
-import "../../../styles/admin-form.css";
-import "../../../styles/admin-orders.css";
+import "../../../styles/admin/admin-form.css";
+import "../../../styles/admin/admin-orders.css";
 
 export default function OrderForm() {
   useTitulo("Administrador - Nuevo pedido");

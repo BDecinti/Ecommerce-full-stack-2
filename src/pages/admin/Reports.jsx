@@ -18,7 +18,7 @@ import {
   desgloseVentas,
   rankingProductos,
 } from "../../utils/reporteVentas.js";
-import "../../styles/admin-reports.css";
+import "../../styles/admin/admin-reports.css";
 
 const fechaCorta = (d) => d.toLocaleDateString("es-CL", { dateStyle: "short" });
 

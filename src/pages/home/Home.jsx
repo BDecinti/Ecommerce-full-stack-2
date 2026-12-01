@@ -5,7 +5,7 @@ import { useProductos } from "../../context/ProductContext.jsx";
 import ProductImage from "../../components/products/ProductImage.jsx";
 import { OFERTAS_ID } from "../../data/categorias.js";
 import { imagenesCategorias } from "../../data/imagenesCategorias.js";
-import "../../styles/styles.css";
+import "../../styles/base/styles.css";
 export default function Home() {
   useTitulo("MiTienda - Tu próximo nivel");
   const { productos } = useProductos();

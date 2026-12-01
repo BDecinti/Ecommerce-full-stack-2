@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import useTitulo from "../../hooks/useTitulo.js";
-import "../../styles/nosotros.css";
+import "../../styles/pages/nosotros.css";
 export default function About() {
   useTitulo("MiTienda - Nosotros");
   return (

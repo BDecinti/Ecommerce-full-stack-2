@@ -13,8 +13,8 @@ import {
   filtrosIniciales,
   marcasDe,
 } from "../../utils/filtrarProductos.js";
-import "../../styles/styles.css";
-import "../../styles/categories.css";
+import "../../styles/base/styles.css";
+import "../../styles/pages/categories.css";
 
 // Página de categorías: menú a la izquierda y, a la derecha, los productos de la categoría elegida
 // (o todos, en /categories). Una categoría general incluye los productos de sus subcategorías.

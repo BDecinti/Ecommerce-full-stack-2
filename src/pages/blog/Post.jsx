@@ -2,7 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import useTitulo from "../../hooks/useTitulo.js";
 import { posts } from "../../data/posts.js";
 import { rutaImagen } from "../../data/productos.js";
-import "../../styles/blog-detalle.css";
+import "../../styles/pages/blog-detalle.css";
 
 // Una sola página para todas las entradas del blog (antes post-1.html y post-2.html)
 export default function Post() {

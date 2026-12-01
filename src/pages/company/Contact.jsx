@@ -1,7 +1,7 @@
 import { useState } from "react";
 import useTitulo from "../../hooks/useTitulo.js";
 import { api } from "../../services/api.js";
-import "../../styles/contacto.css";
+import "../../styles/pages/contacto.css";
 export default function Contact() {
   useTitulo("MiTienda - Contacto");
   const [mensaje, setMensaje] = useState("");

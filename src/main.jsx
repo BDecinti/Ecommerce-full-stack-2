@@ -25,8 +25,8 @@ import ConnectionBoundary from "./components/layout/ConnectionBoundary.jsx";
 // ScrollToTop: el boton flotante para volver arriba.
 import ScrollToTop from "./components/layout/ScrollToTop.jsx";
 // Estilos CSS globales: Vite los agrega a la pagina.
-import "./styles/global.css";
-import "./styles/refinements.css";
+import "./styles/base/global.css";
+import "./styles/base/refinements.css";
 
 // LINEA CLAVE: busca el <div id="root"> de index.html, se lo entrega a React (createRoot)
 // y dibuja adentro (render) todo lo que esta entre parentesis.

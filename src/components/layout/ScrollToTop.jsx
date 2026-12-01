@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import "../../styles/scroll-top.css";
+import "../../styles/components/scroll-top.css";
 
 const UMBRAL = 300; // px de scroll a partir de los cuales aparece el botón
 const DURACION = 900; // ms que dura la animación de subida

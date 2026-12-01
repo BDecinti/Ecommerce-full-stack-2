@@ -1,7 +1,7 @@
 import { NavLink } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext.jsx";
 import AdminIcon from "./AdminIcon.jsx";
-import "../../styles/admin.css";
+import "../../styles/admin/admin.css";
 
 const ENLACES = [
   { to: "/admin", texto: "Dashboard", icono: "dashboard", end: true },

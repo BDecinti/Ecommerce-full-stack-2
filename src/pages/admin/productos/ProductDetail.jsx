@@ -6,7 +6,7 @@ import useTitulo from "../../../hooks/useTitulo.js";
 import { useProductos } from "../../../context/ProductContext.jsx";
 import { useCategorias } from "../../../context/CategoryContext.jsx";
 import { formatearPrecio } from "../../../data/productos.js";
-import "../../../styles/admin-detail.css";
+import "../../../styles/admin/admin-detail.css";
 
 export default function ProductDetail() {
   useTitulo("Administrador - Mostrar Producto");

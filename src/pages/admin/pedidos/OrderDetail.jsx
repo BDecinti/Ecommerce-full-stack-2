@@ -7,8 +7,8 @@ import EstadoBadge from "../../../components/pedidos/EstadoBadge.jsx";
 import EstadoSelect from "../../../components/pedidos/EstadoSelect.jsx";
 import OrderInfo from "../../../components/pedidos/OrderInfo.jsx";
 import OrderItemsTable from "../../../components/pedidos/OrderItemsTable.jsx";
-import "../../../styles/admin-detail.css";
-import "../../../styles/admin-orders.css";
+import "../../../styles/admin/admin-detail.css";
+import "../../../styles/admin/admin-orders.css";
 
 export default function OrderDetail() {
   const { id } = useParams();

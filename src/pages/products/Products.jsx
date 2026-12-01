@@ -10,7 +10,7 @@ import {
   filtrosIniciales,
   marcasDe,
 } from "../../utils/filtrarProductos.js";
-import "../../styles/styles.css";
+import "../../styles/base/styles.css";
 export default function Products() {
   useTitulo("MiTienda - Productos");
   const { productos } = useProductos();

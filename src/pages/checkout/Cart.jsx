@@ -5,7 +5,7 @@ import { useCart } from "../../context/CartContext.jsx";
 import useTitulo from "../../hooks/useTitulo.js";
 import { formatearPrecio } from "../../data/productos.js";
 import ProductImage from "../../components/products/ProductImage.jsx";
-import "../../styles/styles.css";
+import "../../styles/base/styles.css";
 
 export default function Cart() {
   useTitulo("MiTienda - Carrito");

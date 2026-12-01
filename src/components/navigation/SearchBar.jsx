@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
-import "../../styles/search-bar.css";
+import "../../styles/components/search-bar.css";
 
 // Barra de búsqueda del navbar: al enviarla lleva a /products?q=texto. No filtra nada por sí misma.
 export default function SearchBar() {

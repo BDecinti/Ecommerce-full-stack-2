@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useLocation } from "react-router-dom";
 import CategoryMenu from "./CategoryMenu.jsx";
-import "../../styles/category-dropdown.css";
+import "../../styles/components/category-dropdown.css";
 
 // Botón "Categoría" del navbar (icono de tres barras) que despliega el menú de categorías.
 // Se cierra al elegir una categoría, al hacer clic fuera o al presionar Escape. Solo abre y cierra:

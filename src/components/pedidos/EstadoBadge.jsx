@@ -1,5 +1,5 @@
 import { estadosPedido } from "../../data/estadosPedido.js";
-import "../../styles/admin-orders.css";
+import "../../styles/admin/admin-orders.css";
 
 // Muestra el estado de un pedido como una etiqueta de color. No sabe nada más del pedido.
 export default function EstadoBadge({ estado }) {

@@ -1,5 +1,5 @@
 import { filtrosIniciales } from "../../utils/filtrarProductos.js";
-import "../../styles/product-filters.css";
+import "../../styles/components/product-filters.css";
 
 // Panel de filtros (marca, precio, disponibilidad y orden). Solo muestra los controles:
 // el estado vive en la página, que recibe cada cambio con onChange(nuevosFiltros).

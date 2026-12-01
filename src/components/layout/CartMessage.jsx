@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { useCart } from "../../context/CartContext.jsx";
-import "../../styles/cart-message.css";
+import "../../styles/components/cart-message.css";
 
 const DURACION_MS = 3000;
 

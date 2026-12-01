@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext.jsx";
 import useTitulo from "../../hooks/useTitulo.js";
-import "../../styles/signup.css";
+import "../../styles/pages/signup.css";
 
 export default function Signup() {
   useTitulo("Registro de Usuario");

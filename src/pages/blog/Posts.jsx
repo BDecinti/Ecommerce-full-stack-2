@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import useTitulo from "../../hooks/useTitulo.js";
 import { posts } from "../../data/posts.js";
 import { rutaImagen } from "../../data/productos.js";
-import "../../styles/blogs.css";
+import "../../styles/pages/blogs.css";
 
 export default function Posts() {
   useTitulo("MiTienda - Blogs");

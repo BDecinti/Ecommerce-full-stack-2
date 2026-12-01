@@ -6,7 +6,7 @@ import { usePedidos } from "../../context/PedidoContext.jsx";
 import AdminTitle from "../../components/admin/AdminTitle.jsx";
 import OrderTable from "../../components/pedidos/OrderTable.jsx";
 import { formatearPrecio } from "../../data/productos.js";
-import "../../styles/admin-home.css";
+import "../../styles/admin/admin-home.css";
 
 // Dashboard del panel: resume productos, inventario, usuarios y ventas a partir de los datos guardados.
 export default function Dashboard() {

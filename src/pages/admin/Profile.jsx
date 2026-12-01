@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import useTitulo from "../../hooks/useTitulo.js";
 import { useAuth } from "../../context/AuthContext.jsx";
-import "../../styles/admin-detail.css";
+import "../../styles/admin/admin-detail.css";
 
 const DATOS = [
   ["RUN", "run"],

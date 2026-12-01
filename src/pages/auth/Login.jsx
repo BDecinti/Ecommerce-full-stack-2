@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext.jsx";
 import useTitulo from "../../hooks/useTitulo.js";
-import "../../styles/login.css";
+import "../../styles/pages/login.css";
 import { rutaTrasLogin } from "../../utils/permisos.js";
 
 export default function Login({ onSuccess, modal = false }) {

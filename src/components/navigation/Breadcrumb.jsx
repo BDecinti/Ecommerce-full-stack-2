@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import "../../styles/breadcrumb.css";
+import "../../styles/components/breadcrumb.css";
 
 // Ruta de navegación pequeña bajo el navbar: Home → Categoría → Notebooks → Notebooks gamers.
 // Recibe items = [{ texto, to? }]; el último (o cualquiera sin `to`) se muestra sin enlace.
